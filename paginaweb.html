@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Nuestra historia de amor</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Georgia', serif;
+            background-color: #fffafc;
+            color: #4a4a4a;
+        }
+
+        header {
+            background-color: #ffe4e9;
+            color: #6b705c;
+            padding: 30px 0;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        header img {
+            width: 100px;
+            border-radius: 50%;
+            box-shadow: 0 0 10px #f8c8dc;
+        }
+
+        header h1 {
+            font-size: 40px;
+            color: #d88ca4;
+            margin-top: 15px;
+            font-family: 'Brush Script MT', cursive;
+        }
+
+        nav {
+            background-color: #f8c8dc;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 12px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        nav button {
+            background: none;
+            border: none;
+            color: #6b705c;
+            font-weight: bold;
+            margin: 8px 15px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        nav button:hover {
+            color: #d88ca4;
+        }
+
+        .seccion {
+            display: none;
+            padding: 40px 20px;
+            text-align: center;
+            background-color: #fffafc;
+        }
+
+        .seccion.activa {
+            display: block;
+        }
+
+        .seccion h2 {
+            color: #d88ca4;
+            font-size: 30px;
+            margin-bottom: 20px;
+            font-family: 'Brush Script MT', cursive;
+        }
+
+        .seccion p {
+            font-size: 20px;
+            line-height: 1.8;
+            max-width: 800px;
+            margin: auto;
+            color: #4a4a4a;
+        }
+
+        footer {
+            background-color: #ffe4e9;
+            color: #6b705c;
+            text-align: center;
+            padding: 20px;
+            font-size: 16px;
+            box-shadow: 0 -2px 5px rgba(0,0,0,0.05);
+        }
+
+        .corazon {
+            font-size: 24px;
+            color: #d88ca4;
+            margin: 10px;
+        }
+    </style>
+    <script>
+        function mostrarSeccion(id) {
+            const secciones = document.querySelectorAll('.seccion');
+            secciones.forEach(sec => sec.classList.remove('activa'));
+            document.getElementById(id).classList.add('activa');
+        }
+
+        window.onload = () => {
+            mostrarSeccion('inicio');
+        };
+    </script>
+</head>
+<body>
+
+    <header>
+        <img src="C:\Users\MINEDUCYT\OneDrive\Escritorio\modulo\pnjj.png" alt="">
+        <h1>🌸 Nuestro amor (Nathy y Alex) 🌸</h1>
+    </header>
+
+    <nav>
+        <button onclick="mostrarSeccion('inicio')">Inicio</button>
+        <button onclick="mostrarSeccion('historia')">Historia de amor</button>
+        <button onclick="mostrarSeccion('poemas')">Poemas</button>
+        <button onclick="mostrarSeccion('Carta')">Carta</button>
+    </nav>
+
+    <div id="inicio" class="seccion activa">
+        <h2>Bienvenida nuestro rincón 💌</h2>
+        <p>
+            Esta página está hecha con todo el amor del mundo para ti.<br>
+            Esra hecha con todo el amor que te tengo, todo lo que amo ers tu, <br>
+            esta concentrado en una persona, een un solo cuerpo, el tuyo el del <br>
+            amor de mi via, Te amo Stefany Nathalia Galvez Quintanilla,espero que <br>
+            muy pronto sea de Gómez mi esposa y con la persona que quiero todo, disfruta <br>
+            de esta pagina que refleje nuestro amor, cada palabra que dicte nuestra promesa y, <br>
+            legado de amor, un amor como el fuego de intenso y calido, que pese a los obstaculos o <br>
+            todo lo que venga siempre vamos a recuperarnos juntos incluso en nuestras differencias <br>
+            nos amamos y amaremos cambiaremos el uno para el otro como pareja, novios, amigos, amantes, <b>
+                cualquier cosas vamos a salir adelante junto a Dios. Te Amo.</b>
+            Tambien aquí guardamos nuestros recuerdos, palabras bonitas, canciones que nos unen y todo lo que hace especial nuestra historia.<br>
+            ¡Gracias por ser parte de esta aventura de amor!
+        </p>
+        <div class="corazon">💗 💚 💙</div>
+    </div>
+
+    <div id="historia" class="seccion">
+        <h2>Historia de amor 💘</h2>
+        <p>
+            Amo mi cumpleaños porque justo ese dia 15 de enero de 2024, cuando vi a una niña <br>
+            a la par de los baños te vi y te quite la mirada por pena, pasem semanas pensandote, <br>
+            queria conocete y saber tu nombre. Al principio no sabia que sntia, cuando nos <br>
+            hablabamos mas me interesaste, vi que eras amable, buena persona, de un enorme corazon, <br>
+            jamas pense que hasta me qiero casar contigo, hemos vivido tantas cosas juntos, no puedo <br>
+            creer que hubiera tenido un mujer como usted, es todo lo que soñe, eres mi dulce sueño <br>
+            quiero hijos, o lo que Dio nos de, solo quiero estar a tu lado en un futuro y jamas dejarte, <br>
+            que jamas dejar que te sientas sola, quiero que siempre sientas mi amor por ti, ese calido y fuerte <br>
+            amor, el que siento por ti, pasar de estar secos, casi no conocernos a estar enamorados,<br>
+            me acuerdo el día que te pedi ser mi novia, era el 05/07/2024, a las 12 de la tarde <br>
+            estabas con trenzas te veia super hermosa y no me podia creer que iba a cofesar mi amor por alguien <br>
+            tan magnifica como eres tu, estaba nervioso pero lo dije, cuando me dijo que si empezo, <br>
+            empezó nuestra historia de amor, hoy en dia hemos vivido demasiadas cosas, hemos crecido junos, <br>
+            cada dia es un paso mas para el dia de nuestra boda, para el dia que por fin te declare mi amor. <br>
+            antes de seguir quisiera que recordaramos nuestro progreso como pareja, la verdad jamas pense tener novia <br>
+            a esta edad, ni mucho menos que se me declararan jajajaja dejame asi me amas, ps, el año antepasado yo estaba <br>
+            yo soñe mi novia ideal, chelita, ojos cafes, pelo negr largo ondulado o lizo, delicada, que se viera y comportara <br>
+            como princesa, de buen cuerpo, dulce, amigable, carismatica, y lo mas imprtante que crellera en Dios y que de verdad <br>
+            me amara y nunca me dejara ni traicionara, el 15 de eneo yo te vi y me diste curiosidad, nunca pense que esa mujer tan bella <br>
+            tan hermosa seria mia, seria mi esposa y la mujer de mi vida mi media naranja. <br>
+            me decian que no me confara porq ya habias terminado a los 2 meses por ahi, pero eso no me hizo detenerme o dudarbr
+            solo queria tenerte a ti y luchar por ti darte todo lo que se merece, cada mes que pasabamos subia de dificultad, <br>
+            casi terminabamos muchas veces pero jamas ns detuvo eso, ahora estamos mas juntos que nunca, erees el amor de mi vida <br>
+            superaremos cada osbtaculo juntos, espero que disfrutes este dia, tu cumpleaños disfrutalo, ddsifrutade tu comida, <br>
+            she que ha sido dificil por lo de mis suegros y doy mil gracias a Dios de que ño les paso nd, recuerda que Dios actua de muchas formas <br>
+             que todo saldra bien. <br>
+             el proximmo año sera muy dificil sera tu primer año de bachillerato pero se que tu puedes y que lograras superar cada obstaculo <br>
+             te ayudare en todo lo que pueda, y tratare de ser tu apoyo, aunque no podamos hablar mucho se que vamos a seguir coo siempre llenos de amor.💕 <br>
+
+             <h2 style="color: darkgreen;">Espero que hayas disfrutado y que te haya gustado esta seccion de nuestra historia de amor te amo Nathalia.</h2>
+        </p>
+    </div>
+
+    <div id="poemas" class="seccion">
+        <h2>poemas de mi amor para ti</2>
+        <p>
+            Aquí irán los poemas que te quiero dedicar, llenos de ternura y pasión.
+        </p>
+
+  <!-- Poema 1 -->
+  <h1 style="color:#556B2F;">El Abrazo de tu Piel</h1>
+  Tu cuerpo es un templo sagrado,<br>
+  donde mi alma encuentra calma.<br>
+  Cada roce es fuego callado,<br>
+  que enciende mi pecho con llama.<br><br>
+
+  Tus manos son ríos de vida,<br>
+  tu piel, un refugio de sol.<br>
+  Allí mi tristeza se olvida,<br>
+  y renace mi amor en tu voz.<br><br>
+
+  <!-- Poema 2 -->
+  <h1 style="color:#556B2F;">Latidos</h1>
+  En tu pecho escucho un canto,<br>
+  suave, constante, divino.<br>
+  Es un murmullo que encanto,<br>
+  que guía siempre mi destino.<br><br>
+
+  Tus latidos marcan el tiempo,<br>
+  en su compás me quiero quedar.<br>
+  Amor eterno, dulce y lento,<br>
+  en tu corazón quiero habitar.<br><br>
+
+  <!-- Poema 3 -->
+  <h1 style="color:#556B2F;">Caricia</h1>
+  Una caricia tuya me eleva,<br>
+  más allá del cielo y el mar.<br>
+  En cada roce mi ser se renueva,<br>
+  en tu ternura quiero habitar.<br><br>
+
+  Tus labios rozan los míos,<br>
+  como susurro que enciende pasión.<br>
+  En ese instante soy todo rocío,<br>
+  entregado a tu dulce emoción.<br><br>
+
+  <!-- Poema 4 -->
+  <h1 style="color:#556B2F;">Refugio</h1>
+  Eres refugio en mi tormenta,<br>
+  faro brillante en mi oscuridad.<br>
+  Tu amor es llama que nunca se ausenta,<br>
+  mi verdad, mi eternidad.<br><br>
+
+  Cuando el mundo me pesa en los hombros,<br>
+  tus brazos son mi lugar seguro.<br>
+  En ellos me pierdo sin escombros,<br>
+  y mi alma descansa en lo puro.<br><br>
+
+  <!-- Poema 5: --->
+  <h1 style="color:#556B2F;">El Brillo</h1>
+  El brillo de tus ojos, oh hermoso brillo.<br>
+  Ese brillo que me ilumina el corazón.<br>
+  Mi alma goza en tu cálido color,<br>
+  es abrazador, es ardiente,<br>
+  tan cálido como una manta en medio del frío.<br><br>
+
+  Tus bellos labios, como sol,<br>
+  tan dulces palabras de amor,<br>
+  hacen bailar mi alma<br>
+  al son de tu voz cercana.<br><br>
+
+  El brillo, el brillo de tu corazón<br>
+  me atrapó, me cegó y me calmó.<br>
+  Al ver tus mejillas, el brillo de tu piel,<br>
+  la alegría al verte sonreír me invade,<br>
+  se desborda como el amor que siento por ti.<br><br>
+
+  Como el calor de tu cuerpo,<br>
+  la dulzura de tu tacto,<br>
+  me ensordece los problemas,<br>
+  me arranca de ellos<br>
+  y me hace estar en mi lugar seguro.<br><br>
+
+  Solo verte me ayuda,<br>
+  ver el brillo de la mujer más hermosa del mundo,<br>
+  el amor de mi vida que me domina<br>
+  y que me conquistó.<br><br>
+
+  Me conquistaste desde que te vi.<br>
+  Con esos hermosos ojos me hechizaste,<br>
+  me dejaste como loco.<br>
+  Pronto llegará el día<br>
+  en que toque tu cintura<br>
+  y te bese en el altar.<br><br>
+
+  Y tu brillo me lleve<br>
+  y me llene de gozo a tu lado.<br>
+    </div>
+
+    <div id="canciones" class="seccion">
+        <h2>Nuestras canciones 🎶</h2>
+        <p>
+            Esta sección es para compartir nuestras canciones favoritas o letras que nos identifican.<br>
+            Puedes insertar enlaces de YouTube o archivos de audio que te recuerden a nosotros.
+        </p>
+    </div>
+
+    <div id="Carta" class="seccion">
+        <h2>Carta </h2>
+        <p>
+        En esta carta quiero desearte feliz cumpleaños, en el momento que estoy escribiendo esto, tu estas enojada <br>
+        conmigo porq es el sabado mañana nos veremmos y se porq estas enojada es porq en este momento no te comprendi <br>
+        porq en mi mente estaba preocupado por el regalo del domingo, hablando de el espero q ya lo tengas y lo hayas usado en ti <br>
+        y mas importante q no me lo haya rechazado porq bien me la se como sos, y me leleria mucho porq si no es mucho, pero <br>
+        te los di por un motivo, una de las cosas que mas quiero es hacerte una fiesta y al saber por todo lo que has pasado <br>
+         y quise darte mjr eso en vez del oso o la bolsa porq quiero q disfrutes con tu familia que comas lo que usted quiera por lo que <br>
+         usted se esforzo tanto, te dije que cofies en Dios porq de un momento a otro todo puede ir mejor, ahi q tener un poco de fe <br>
+         quiero q este dia lo disfrutes a pases bien y comas sushi, el dia de mañana primero Dios nos veamos, y pueda darte tu otro gran regalo <br>
+         que lo hice como a usted le gusta con amor, dedicacion y todo lo que siento por ti lo hce desde cero me esforce por ello <br>
+         ya deseo verte y abrazarte, feliz 16 años de vida, de mi mayor tesoro te deseo lo mejor y te doy y dare todo mi amor para mi niña <br>
+         de ojos lindos, este dia es unico y especial no solo para ti, sino para todos los que te rodean y te quieren, para mi tu esposo, <br>
+        me alegra el alma y el corazon haber cocnocido tu hermoso ser, doy gracias  a Dios ppor seemejante bra de arte que me envio, me confio su mayor tesoro <br>
+        y este dia ese tesoro esta de fiesta, es el dia que cumple años mi Stefany Nathalia Galvez Quintanilla el amor de mi vida y el ser mas hermoso del univero <br>
+        de la historia jamas vista eres simplemente hermosa. <br>
+        <br>
+        Tambien asi como te deseo feliz cumpleaños te quiero dar las gracias por todo me hs dado tanto no solo material sino me has ech sentirme seguro <br>
+        me has dado tu amor, confianza, y tiempo, me has dado comprension me has aguantado y pese a que si peleamos mumca me dejas de amar, te amo tanto <br>
+        que te vuelvo a repetir, jamas te dejare por nd del mundo, lucharemos juntos, y dRaremos lo mjr de los dos como nathy y alex o alex y nathy, pero <br>
+        siempre unidos no solo con amor si no con enojo, trisiteza, felicidad y todo lo q hemos vvido juntos como nvs y primero Dios como esposos, te amo.  
+          
+        </p>
+    </div>
+
+    <footer>
+        &copy; 2025 Alex & Nathalia — Siempre enamorados 💗🌿💙
+    </footer>
+
+</body>
+</html>
